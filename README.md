@@ -30,8 +30,10 @@ E and sail the wet salt at twice walking pace.
 - Art: one held palette — bleached salt, teal shallows, oxblood
   and brass; cracked-pan lattice, glinting pools, long shadows,
   a feather-hatted hero readable as a silhouette, dusk vignette.
-- Static files under `game/`, no build step, no network, zero
-  audio. `main.ts` hands in `game/` + `screenshots/` and writes
+- Static files under `game/` (engine, art and HUD in one authored
+  `game/src/main.js`, world data in `game/src/world.js`), no build
+  step, no network, zero audio. `main.ts` hands in `game/` +
+  `screenshots/` and writes
   `dossier.json` with the kit's vendored library. Screenshots are
   real renders staged by the engine's own `?shot=` scenes
   (cover mid-journey at the lit lighthouse, under sail past the

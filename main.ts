@@ -2,7 +2,9 @@
 // dossier.json via the kit vendor lib, unchanged from the starter.
 // Outside the grader, MAKEFUN_OUTPUT_DIR stands in for /output.
 // Caps mirror the kit starter exactly; screenshots are real renders
-// of the game's own canvas code in headless Chromium (shot.mjs).
+// of the game's own canvas code staged by its ?shot= scenes.
+// B-route rewrite: engine, art and HUD live in game/src/main.js,
+// authored in the main session; shot.mjs is gone.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
